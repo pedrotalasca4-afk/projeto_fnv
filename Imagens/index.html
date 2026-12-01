@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="História, personagens, roleplay, facções e importância de Fallout: New Vegas.">
+  <meta name="theme-color" content="#07090f">
+  <title>Fallout: New Vegas | Deserto do Mojave</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    try {
+      if (localStorage.getItem("darkMode") === "false") {
+        document.documentElement.dataset.theme = "light";
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Fallout New Vegas — Início">
+        <span class="logo-mark">FNV</span><span class="logo-text">Mojave</span>
+      </a>
+
+      <nav class="navbar" id="primary-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#history">História</a></li>
+          <li><a href="#characters">Personagens</a></li>
+          <li><a href="#roleplay">Roleplay</a></li>
+          <li><a href="#factions">Facções</a></li>
+          <li><a href="#importance">Importância</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Alternar tema claro/escuro" aria-pressed="true">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+          <i class="fa-solid fa-sun" aria-hidden="true"></i>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-nav">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">2010 · Obsidian Entertainment</span>
+          <h1>Fallout: New Vegas <span class="no-wrap">no deserto do <span class="gradient-text">Mojave.</span></span></h1>
+          <p class="lead">Mais de 12 milhões de cópias vendidas, um mundo vasto e cheio de possibilidades e discussões que ainda são faladas até hoje. Isso é Fallout: New Vegas.</p>
+
+          <div class="hero-actions">
+            <a href="#history" class="btn btn-primary">Conheça a história <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a href="#characters" class="btn btn-ghost">Seus personagens</a>
+          </div>
+
+          <dl class="stats">
+            <div><dt>Cópias vendidas</dt><dd>12 M+</dd></div>
+            <div><dt>Armas no arsenal</dt><dd>350+</dd></div>
+            <div><dt>Meses de produção</dt><dd>18</dd></div>
+          </dl>
+        </div>
+
+        <figure class="hero-visual product-frame reveal">
+          <img src="Imagens/capa-new-vegas.jpg" width="1000" height="1500" alt="Ranger da NCR com revólver e New Vegas ao fundo" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <!-- História -->
+    <section id="history" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">História</span>
+          <h2>Você é alguém muito sortudo</h2>
+        </header>
+
+        <div class="split">
+          <div class="reveal">
+            <p>Você é um carteiro que levava uma entrega, mas acabou sendo emboscado e levou um tiro na cabeça. Agora sua missão principal é encontrar o homem que te deu um tiro.</p>
+            <p>E depois disso você deve decidir o destino de todo o deserto do Mojave.</p>
+
+            <ol class="timeline">
+              <li><span>Ato 1</span><p>Acorde em Goodsprings</p></li>
+              <li><span>Ato 2</span><p>Encontre o homem que te deu um tiro</p></li>
+              <li><span>Ato 3</span><p>Decida seu lado</p></li>
+              <li><span>Ato Final</span><p>A grande Batalha de Hoover Dam</p></li>
+            </ol>
+          </div>
+
+          <figure class="product-frame reveal">
+            <img src="Imagens/carteiro-mojave.jpg" width="1080" height="1920" loading="lazy" alt="O Carteiro caminhando por uma estrada no deserto do Mojave">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personagens -->
+    <section id="characters" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Personagens</span>
+          <h2>Personagens incríveis e simples que marcam</h2>
+          <p>Companheiros e figuras centrais que moldam a sua jornada pelo Mojave.</p>
+        </header>
+
+        <div class="games-grid">
+          <article class="game-card reveal">
+            <div class="cover"><img src="Imagens/craig-boone.png" width="800" height="1000" loading="lazy" alt="Craig Boone"></div>
+            <div class="game-body">
+              <span class="tag">Companheiro</span>
+              <h3>Craig Boone</h3>
+              <p>Um sniper sério com um passado misterioso envolvendo sua esposa.</p>
+            </div>
+          </article>
+
+          <article class="game-card reveal">
+            <div class="cover"><img src="Imagens/benny.jpg" width="800" height="1100" loading="lazy" alt="Benny"></div>
+            <div class="game-body">
+              <span class="tag">NPC</span>
+              <h3>Benny</h3>
+              <p>Um desgraçado carismático com falas icônicas e dono de cassino.</p>
+            </div>
+          </article>
+
+          <article class="game-card reveal">
+            <div class="cover"><img src="Imagens/arcade-gannon.jpg" width="1000" height="1400" loading="lazy" alt="Arcade Gannon"></div>
+            <div class="game-body">
+              <span class="tag">Companheiro</span>
+              <h3>Arcade Gannon</h3>
+              <p>Um gênio com bom coração, mas com um passado obscuro que não ousa falar.</p>
+            </div>
+          </article>
+
+          <article class="game-card reveal">
+            <div class="cover"><img src="Imagens/caesar.jpg" width="800" height="1100" loading="lazy" alt="Caesar"></div>
+            <div class="game-body">
+              <span class="tag">NPC</span>
+              <h3>Caesar</h3>
+              <p>Líder e tirano da Legião, um homem que apenas com simples palavras criou um império feito à base de sangue.</p>
+            </div>
+          </article>
+
+          <article class="game-card reveal">
+            <div class="cover"><img src="Imagens/mr-house.jpg" width="800" height="1000" loading="lazy" alt="Mr. House"></div>
+            <div class="game-body">
+              <span class="tag">NPC</span>
+              <h3>Mr. House</h3>
+              <p>O grande gênio e líder de New Vegas: com sua inteligência, criou uma cidade que sobreviveu ao apocalipse e ainda brilha no deserto.</p>
+            </div>
+          </article>
+
+          <article class="game-card reveal">
+            <div class="cover"><img src="Imagens/raul-tejada.jpg" width="800" height="1000" loading="lazy" alt="Raul Tejada"></div>
+            <div class="game-body">
+              <span class="tag">Companheiro</span>
+              <h3>Raul Tejada</h3>
+              <p>Um ghoul pistoleiro com fantasmas do passado ainda assombrando sua vida.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roleplay -->
+    <section id="roleplay" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Roleplay</span>
+          <h2>Jogue como quiser, com o que quiser</h2>
+          <p>Escolha seu estilo de abordagem e o papel do seu personagem no deserto.</p>
+        </header>
+
+        <div class="tech-grid">
+          <div class="panel reveal">
+            <h3>Jogue com</h3>
+            <dl class="specs">
+              <div><dt>Balística</dt><dd>Pistolas</dd></div>
+              <div><dt>Longo alcance</dt><dd>Rifles</dd></div>
+              <div><dt>Tecnologia</dt><dd>Armas de energia</dd></div>
+              <div><dt>Alto impacto</dt><dd>Explosivos</dd></div>
+              <div><dt>Corpo a corpo</dt><dd>Seus punhos</dd></div>
+              <div><dt>Persuasão</dt><dd>Suas palavras</dd></div>
+            </dl>
+          </div>
+
+          <div class="features">
+            <article class="feature reveal">
+              <i class="fa-solid fa-hat-cowboy" aria-hidden="true"></i>
+              <div>
+                <h3>Um cowboy</h3>
+                <p>Alguém que caça aqueles que amedrontam os mais fracos.</p>
+              </div>
+            </article>
+
+            <article class="feature reveal">
+              <i class="fa-solid fa-sack-dollar" aria-hidden="true"></i>
+              <div>
+                <h3>Um mercenário</h3>
+                <p>Só se interessa por dinheiro e faz qualquer trabalho sujo.</p>
+              </div>
+            </article>
+
+            <article class="feature reveal">
+              <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+              <div>
+                <h3>Um guerreiro</h3>
+                <p>Que luta por sangue, glória e fama.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facções -->
+    <section id="factions" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Facções</span>
+          <h2>Grupos através do deserto</h2>
+          <p>Forças políticas, tribos e organizações disputando influência em New Vegas.</p>
+        </header>
+
+        <figure class="strip-banner reveal">
+          <img src="Imagens/new-vegas-strip.jpg" width="1200" height="675" loading="lazy" alt="Entrada da New Vegas Strip à noite">
+        </figure>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card reveal">
+            <div class="product-frame"><img src="Imagens/ncr.jpg" width="800" height="500" loading="lazy" alt="Bandeira da Nova República da Califórnia"></div>
+            <figcaption>
+              <h3>Nova República da Califórnia</h3>
+              <p>Um governo que replica a democracia, mas traz tantos seus benefícios e malefícios.</p>
+              <span class="meta">Facção majoritária</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <div class="product-frame"><img src="Imagens/new-vegas.jpg" width="800" height="800" loading="lazy" alt="New Vegas"></div>
+            <figcaption>
+              <h3>New Vegas</h3>
+              <p>Uma cidade que sobreviveu ao apocalipse, onde só os mais ricos podem entrar.</p>
+              <span class="meta">A Strip</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <div class="product-frame"><img src="Imagens/legiao-de-caesar.png" width="800" height="800" loading="lazy" alt="Bandeira da Legião de Caesar"></div>
+            <figcaption>
+              <h3>A Legião de Caesar</h3>
+              <p>Uma tribo escravagista e militarista, bruta e cruel contra seus inimigos.</p>
+              <span class="meta">Facção majoritária</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <div class="product-frame"><img src="Imagens/irmandade-do-aco.png" width="800" height="900" loading="lazy" alt="Emblema da Irmandade do Aço"></div>
+            <figcaption>
+              <h3>Irmandade do Aço</h3>
+              <p>Uma facção paramilitar tecnocrática que coleta todo tipo de tecnologia do pré-guerra.</p>
+              <span class="meta">Tecnologia pré-guerra</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <div class="product-frame"><img src="Imagens/great-khans.jpg" width="800" height="800" loading="lazy" alt="Emblema dos Great Khans"></div>
+            <figcaption>
+              <h3>Great Khans</h3>
+              <p>Conhecida por sua cultura guerreira, capacetes com chifres, produção e tráfico de drogas.</p>
+              <span class="meta">Cultura tribal</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <div class="product-frame"><img src="Imagens/seguidores-do-apocalipse.png" width="800" height="800" loading="lazy" alt="Símbolo dos Seguidores do Apocalipse"></div>
+            <figcaption>
+              <h3>Seguidores do Apocalipse</h3>
+              <p>Organização humanitária, pacifista focada em educação gratuita, medicina e agricultura.</p>
+              <span class="meta">Apoio humanitário</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Importância -->
+    <section id="importance" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Importância</span>
+          <h2>Como ele marcou na história dos games</h2>
+          <p>A joia brilhante no meio de jogos.</p>
+        </header>
+
+        <div class="facts-grid">
+          <article class="fact reveal">
+            <i class="fa-solid fa-dumbbell" aria-hidden="true"></i>
+            <h3>Persistência</h3>
+            <p>Seus desenvolvedores só tiveram 18 meses para criar o jogo.</p>
+          </article>
+
+          <article class="fact reveal">
+            <i class="fa-solid fa-book" aria-hidden="true"></i>
+            <h3>Narrativa</h3>
+            <p>Discussões sobre qual o melhor destino para o deserto continuam até hoje.</p>
+          </article>
+
+          <article class="fact reveal">
+            <i class="fa-solid fa-link-slash" aria-hidden="true"></i>
+            <h3>Liberdade</h3>
+            <p>New Vegas deixa o jogador jogar como quiser e deixa ele livre pelo mundo.</p>
+          </article>
+
+          <article class="fact reveal">
+            <i class="fa-solid fa-face-laugh-squint" aria-hidden="true"></i>
+            <h3>Humor</h3>
+            <p>O humor clássico da franquia tirado direto de Fallout 1 &amp; 2.</p>
+          </article>
+
+          <article class="fact reveal">
+            <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+            <h3>Apoio de Fãs</h3>
+            <p>Fãs criam mods para o jogo até hoje, até mesmo os criadores participam.</p>
+          </article>
+
+          <article class="fact reveal">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <h3>Conteúdo</h3>
+            <p>Finais ainda não vistos, conteúdo cortado e recuperado.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo"><span class="logo-mark">FNV</span><span class="logo-text">Mojave</span></a>
+        <p>A joia brilhante no meio de jogos — projeto de fã dedicado a Fallout: New Vegas.</p>
+      </div>
+
+      <nav aria-label="Links do rodapé">
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="#history">História</a></li>
+          <li><a href="#characters">Personagens</a></li>
+          <li><a href="#roleplay">Roleplay</a></li>
+          <li><a href="#factions">Facções</a></li>
+          <li><a href="#importance">Importância</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h3>Redes sociais</h3>
+        <div class="social-links">
+          <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Fallout New Vegas, Projeto de Fã, não associado a Bethesda Softworks.</p>
+      <p>Fotos: Fallout Wiki.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
